@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-010134-C642-PlanarMinimumDistanceGraphsHaveThirdSizeIndependentSets",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "29492f68f021285a946335263a42ecfa0a607d59ae502d6ba530a19238187b27",
+      "source": {
+        "revision": "a250af0bf95232858845914c2b8f117951097e7f",
+        "path": "README.md",
+        "sha256": "8c2dc3f968fd3920e450c45a4a8c5e7d721462ebb5acb31c63072cb62afb3e10",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Some combinatorial and metric problems in geometry (1987), item 5, second paragraph on printed p. 171 (PDF p. 5), beginning “A related problem states as follows”. The counterexample is Figure 1 on printed p. 172 (PDF p. 6).",
+        "prior_credit": "Fan Chung and Ronald L. Graham, and independently János Pach, supplied the counterexample shown in Erdős’s Figure 1. János Pach and Géza Tóth later improved the construction ratio."
+      },
+      "reading": {
+        "en": {
+          "statement": "Does every such graph have an independent set $Y\\subseteq X$ with $|Y|\\ge\\lceil n/3\\rceil$? Equivalently, can we always choose $Y$ with $3|Y|\\ge n$ so that $\\|x-y\\|>1$ for every pair of distinct points $x,y\\in Y$?\n\nErdős recalled his expectation as $g(n)=n/3$, where $g(n)$ is the smallest possible independence number among the admissible graphs on $n$ points. The source gives the equality without a rounding convention, a divisibility restriction, or a threshold for $n$. The bound asked here expresses the lower-bound content for every finite size. Widely separated unit triangles, with a singleton or a unit pair for the remainder when needed, give the matching extremal upper bound $g(n)\\le\\lceil n/3\\rceil$. The same paper reports the counterexample of Chung and Graham, independently found by Pach. Figure 1 has $19$ vertices and independence number $6$, whereas $\\lceil 19/3\\rceil=7$. Taking far-apart copies gives counterexamples of arbitrarily large size. Three copies have $57$ vertices and independence number $18<19$, which also refutes the floor bound and the claim restricted to multiples of three. Pach and Tóth later improved the construction ratio from $6/19$ to $5/16$.",
+          "title": "Erdős’s one-third conjecture for planar minimum-distance graphs",
+          "value": "A fixed statement makes the rounding and separation assumptions explicit and gives a precise target for verifying the historical counterexample."
+        },
+        "zh": {
+          "statement": "这样的每个图是否都有独立集 $Y\\subseteq X$ 满足 $|Y|\\ge\\lceil n/3\\rceil$？等价地，能否总是选出 $Y$，使 $3|Y|\\ge n$，且 $\\|x-y\\|>1$ 对任意不同的 $x,y\\in Y$ 都成立？\n\nErdős 回顾说，他原先认为 $g(n)=n/3$，其中 $g(n)$ 是满足条件的 $n$ 点图的最小独立数。原文写出这个等式，未注明取整方式、整除限制或 $n$ 的起始范围。本题对每种有限规模表述其中的下界。把单位等边三角形相隔足够远，并按余数另加一个单点或一对相距为一的点，可得到对应的极值上界 $g(n)\\le\\lceil n/3\\rceil$。同篇文章给出 Chung 和 Graham 构造的反例，Pach 独立得到这一构造。图 1 有 $19$ 个顶点，独立数为 $6$，而 $\\lceil 19/3\\rceil=7$。将多个副本相隔足够远，可以得到任意大的反例。三个副本共有 $57$ 个顶点，独立数为 $18<19$，也否证了向下取整后的下界和仅对三的倍数提出的下界。Pach 与 Tóth 后来把构造的独立数比例从 $6/19$ 降至 $5/16$。",
+          "title": "Erdős 关于平面最小距离图的三分之一猜想",
+          "value": "固定命题明确了取整和点间距离条件，为验证历史反例提供了精确目标。"
+        }
+      }
+    }
+  }
 }
